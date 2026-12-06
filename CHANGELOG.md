@@ -20,4 +20,5 @@ Repository foundation and validation tooling are being prepared. There is no rel
 
 ### Changed
 
+- The archive metadata titles the record "SC NEUROMORPHIC COMPUTING SYSTEMS NIR Conformance", so it names the group the repository belongs to; only the title changes.
 - The open Dependabot updates are adopted: the development lock moves mkdocs-material to 9.8.1, mypy to 2.4.1, reuse to 6.3.0, types-jsonschema to 4.26.0.20261006 and zizmor to 1.32.0 and adds ast-serialize 0.13.1; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
