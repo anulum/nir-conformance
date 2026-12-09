@@ -20,6 +20,7 @@ NIR-CONFORMANCE — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/nir-conformance)](https://api.reuse.software/info/github.com/anulum/nir-conformance)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17622/badge)](https://www.bestpractices.dev/projects/17622)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985675.svg)](https://doi.org/10.5281/zenodo.24985675)
 
 NIR Conformance is being built to evaluate neuromorphic importer and exporter behaviour against a pinned NIR version, a complete declared suite and independently qualified reference results. It will retain import, export and round-trip evidence, numerical realisation, declared support and located differences. This checkout contains repository validation tooling and documentation. Full foundation qualification is in progress. There is no installed NIR-conformance package, conformance runner, public conformance command or qualified conformance certificate.
 
@@ -41,7 +42,7 @@ Seven repository controls inspect metadata, source attribution, workflows, depen
 
 Use the exact environment in [Contributing](CONTRIBUTING.md). Named commands are make metadata, make source-provenance, make workflows, make dependencies, make docs, make inventory and make licence. Full CI/preflight belongs in CI or an explicitly admitted pre-push environment. See [Validation](VALIDATION.md).
 
-Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No released conformance package, admitted suite, executed framework lane, numerical guarantee, physical result, DOI or hosted service is claimed.
+Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No released conformance package, admitted suite, executed framework lane, numerical guarantee, physical result or hosted service is claimed.
 
 ## Licence
 
