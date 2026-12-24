@@ -130,6 +130,10 @@ REQUIRED_PATHS = frozenset(
 )
 PUBLIC_PATHS = REQUIRED_PATHS | frozenset(
     (
+        ".github/workflows/dependency-review.yml",
+        ".github/workflows/link-check.yml",
+        ".github/workflows/semgrep.yml",
+        ".semgrep.yml",
         ".taplo.toml",
         ".vale.ini",
         ".vale/styles/House/British.yml",
@@ -137,6 +141,7 @@ PUBLIC_PATHS = REQUIRED_PATHS | frozenset(
         ".yamllint.yaml",
         "LICENSES/AGPL-3.0-or-later.txt",
         "LICENSES/LicenseRef-Owner-Supplied-Emblem.txt",
+        "lychee.toml",
         "native-tool-provenance.json",
         "native-tool-provenance.json.license",
         "requirements-rejection.in",
@@ -160,6 +165,7 @@ PUBLIC_PATHS = REQUIRED_PATHS | frozenset(
         "tools/repository_git.py",
         "tools/repository_policy.py",
         "tools/repository_tree.py",
+        "tools/semgrep_check.sh",
         "tools/workflow_rules.py",
         "tools/workflow_yaml.py",
         "workflow-provenance.json",
@@ -168,6 +174,8 @@ PUBLIC_PATHS = REQUIRED_PATHS | frozenset(
 )
 
 SELECTED_CONFIGURATION = {
+    ".semgrep.yml": "e5a789e1b9a34b557cf6c965916394a46a92d82412921ba10bec1fe9e37975e7",
+    "lychee.toml": "362b384e054dd5077f27848f7417fc6ae74aae2148ff63806b0c1605e2794efa",
     ".vale.ini": "ecb583883261ed78a004233161b07085c4629ef680a396858e8652c3b862ffd8",
     ".vale/styles/House/British.yml": "ed3adef10f2cb2568f9929d60284988f1c236bf30b08d15282d40135c09393e5",
     ".vale/styles/House/Promotional.yml": "dc95c162c74cc6f89abf912f6b7a49185e66e7d93e0556d8e28fa463bf2ac3e5",
