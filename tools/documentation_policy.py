@@ -17,9 +17,11 @@ from dataclasses import dataclass
 from pathlib import Path
 
 MAX_BYTES = 2_097_152
+#: Path of the published documentation on its host, as site_url in mkdocs.yml gives it.
+SITE_PATH = "/nir-conformance/"
 SELECTED_INPUTS = {
-    "mkdocs.yml": "f4aa469e2e8f6b15c4a690c2311b8dbfd06a145a991b5ab6f389872c5dc115dd",
-    "tools/documentation_hooks.py": "c25254dab4bbecf8bd6493063f8e71911ec07647712dc11b19af46ce945db18d",
+    "mkdocs.yml": "38c115658b09aaa87eb30984fe8c32b018467663f776b5da07d622c75b6bd4a8",
+    "tools/documentation_hooks.py": "703aea49461d4ddac671ffd00dc168a5cfa337cff47afc59b757efc8206ed5f6",
     "CITATION.cff": "6b5c0f99458ba50c9e071c48e95cf27555e425e9e977ff618c49c422b7d3108a",
     ".zenodo.json": "79e16efc696f5c016370695e2d7ae628f86594000ddbbd754dba6c36a7657e25",
 }
@@ -63,6 +65,8 @@ API_MODULES = frozenset(
         "workflow_rules",
         "workflow_yaml",
         "check_documentation",
+        "check_accessibility",
+        "command_runner",
         "documentation_html",
         "documentation_policy",
         "documentation_hooks",

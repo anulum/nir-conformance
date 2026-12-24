@@ -49,3 +49,5 @@ Repository foundation and validation tooling are being prepared. There is no rel
 - The open Dependabot updates are adopted: the development lock moves coverage to 7.18.0, cyclonedx-bom to 9.0.2, packaging to 26.4, types-markdown to 3.11.4.20261206 and uv to 0.13.13; the rejection lock moves coverage to 7.18.0; the workflows pin github/codeql-action at v4.39.6; CI installs uv 0.13.13, the locked version. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock moves rpds-py to 2026.12.2 and adds conventional-pre-commit 4.5.0, rumdl 0.4.4, taplo 0.9.3, typos 1.53.0 and yamllint 1.38.0. The dependency receipt records what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock adds shellcheck-py 0.12.0.1. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
+
+<!-- releases -->
