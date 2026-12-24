@@ -22,7 +22,7 @@ from typing import TextIO, TypedDict, cast
 
 from bootstrap_native_tools import bootstrap_native_tools
 
-PROVENANCE_SHA256 = "5c7c745b17bebcba20d58f5a1c328416142699d09f519c73783a011249c0a142"
+PROVENANCE_SHA256 = "a0ef6a0a4946580664e7806d80720b9d923233f6355faf0c3e6cd21065e355ff"
 MAX_INPUT_BYTES = 2_097_152
 
 
@@ -165,7 +165,7 @@ def validate_dependency_alignment(root: Path) -> DependencyReport:
         return DependencyReport((DependencyIssue("invocation", "invalid_repository_root", 4),))
     root = Path(os.path.abspath(root))
     reasons: list[DependencyIssue] = []
-    if sys.version_info != (3, 13, 16, "final", 0):
+    if sys.version_info != (3, 13, 18, "final", 0):
         reasons.append(DependencyIssue("tooling_python", "interpreter_not_selected", 3))
     if sys.prefix == sys.base_prefix:
         reasons.append(DependencyIssue("installed_environment", "virtual_environment_required", 3))
