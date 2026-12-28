@@ -22,7 +22,7 @@ REPOSITORY_NAME = "NIR-CONFORMANCE"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/nir-conformance"
-LOCK_SHA256 = "93687736905a5afe65867f1cfbfaeff045ab271cbfe6fe1d903bbe5de948d654"
+LOCK_SHA256 = "973cb08dd06b6998ea00130d9c39d84019eb0668bf5a74fc20b650b8b937dc8a"
 MAX_INPUT_BYTES = 1_048_576
 
 
