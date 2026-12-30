@@ -22,7 +22,7 @@ REPOSITORY_NAME = "NIR-CONFORMANCE"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/nir-conformance"
-LOCK_SHA256 = "c80b1f299b5489b3188f24faad97a75d9d73a22d62a8c3af16576cf50cd799c2"
+LOCK_SHA256 = "a1d1b1ce352b0410da64f75486b28840b8c52f2e358b35c1fe7838ec22d75506"
 MAX_INPUT_BYTES = 1_048_576
 
 
@@ -67,7 +67,7 @@ class Report:
 
         Returns
         -------
-        dict
+        dict[str, object]
             Gate, scope, status and controlled located reasons.
         """
         status = {0: "pass", 2: "refused", 3: "unavailable", 4: "invalid"}[self.exit_code]
@@ -84,7 +84,7 @@ def repository_schema() -> dict[str, object]:
 
     Returns
     -------
-    dict
+    dict[str, object]
         Source-selected identity, empty claims, planned names and toolchain tuple.
 
     Notes
@@ -188,7 +188,7 @@ def validate_repository_metadata(root: Path) -> Report:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected repository containing the three fixed input paths.
 
     Returns
@@ -251,9 +251,9 @@ def main(argv: list[str] | None = None, *, output: TextIO | None = None) -> int:
 
     Parameters
     ----------
-    argv : list of str or None, optional
+    argv : list[str] | None
         Explicit command arguments, or the current process arguments.
-    output : text stream or None, optional
+    output : TextIO | None
         Report destination, defaulting to standard output.
 
     Returns

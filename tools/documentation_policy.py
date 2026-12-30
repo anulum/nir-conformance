@@ -21,7 +21,7 @@ MAX_BYTES = 2_097_152
 SITE_PATH = "/nir-conformance/"
 SELECTED_INPUTS = {
     "mkdocs.yml": "38c115658b09aaa87eb30984fe8c32b018467663f776b5da07d622c75b6bd4a8",
-    "tools/documentation_hooks.py": "703aea49461d4ddac671ffd00dc168a5cfa337cff47afc59b757efc8206ed5f6",
+    "tools/documentation_hooks.py": "86b3a99e452c48cda183ce3c93e58284b3fa3098711d5ec7d1ca69325223140b",
     "CITATION.cff": "6b5c0f99458ba50c9e071c48e95cf27555e425e9e977ff618c49c422b7d3108a",
     ".zenodo.json": "79e16efc696f5c016370695e2d7ae628f86594000ddbbd754dba6c36a7657e25",
 }
@@ -185,7 +185,7 @@ def validate_documentation_configuration(root: Path) -> DocumentationReport:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected checkout; no builder or documented module is invoked.
 
     Returns
